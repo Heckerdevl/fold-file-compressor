@@ -1,5 +1,7 @@
 # Fold — Local file compressor
 
+**[Live Demo](https://fold-compressor.vercel.app/)**
+
 Fold compresses and restores files up to 10 MiB in your browser. Compare Huffman, RLE, LZ77 and LZW, then download a verified archive. A Web Worker processes the bytes locally. Your files stay on your device.
 
 ![Desktop compression results](docs/screenshots/desktop.png)
